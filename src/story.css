@@ -1,0 +1,27 @@
+.story{background:var(--ivory);color:var(--cocoa);padding:0 max(20px,6vw) 72px;overflow:clip}
+.thread{position:fixed;left:0;right:0;bottom:0;height:3px;background:var(--wine);transform-origin:left;transform:scaleX(0);z-index:5}
+.say{max-width:640px;margin:0 auto;padding:36px 0;text-align:center}
+.story h1,.story h2,.story .say p{font-family:'Cormorant Garamond',serif;font-weight:500;margin:0 0 .8em;text-wrap:pretty}
+.story .say p{font-size:clamp(1.3rem,1.15rem + .6vw,1.6rem);line-height:1.55}
+.say>:last-child{margin-bottom:0!important}
+.story h1,.story h2,.story .last p{color:var(--wine)}
+.first{padding:72px 0 36px}.story h1{font-size:clamp(2rem,1.4rem + 2.6vw,3.2rem);line-height:1.18}
+.story .last p{font-size:clamp(1.5rem,1.2rem + 1.3vw,2.1rem);line-height:1.35}
+.look{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,3vw,40px);max-width:900px;margin:4svh auto;align-items:start}
+.look figure{width:auto;margin:0;padding:0;background:none;box-shadow:none;cursor:auto;border-radius:999px 999px 8px 8px;overflow:hidden}
+.look figure:nth-child(2){margin-top:clamp(36px,9vw,130px)}.look img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.group{width:100%;max-width:1100px;height:auto;margin:6svh auto 0;border-radius:12px}
+.sign{text-align:center}.story h2{font-size:clamp(2.2rem,7vw,3.6rem);letter-spacing:.08em}
+.shop{display:flex;width:max-content;margin:auto;padding:12px 30px;background:var(--wine);color:var(--ivory);border-radius:40px}.shop:hover{background:var(--cocoa)}
+header [aria-current=page]{border-bottom:1px solid var(--wine)}
+@media(max-width:420px){header{gap:10px;padding:8px 10px;font-size:12px}header .mono{width:34px}header .logo{font-size:11px}}
+
+/* The group photo stays fixed and softly blurred behind the whole story */
+.story{background:none;color:var(--ivory);min-height:100svh}
+.storybg{position:fixed;top:0;left:0;width:100%;height:100lvh;z-index:-1;overflow:hidden;background:#2a1013}
+.storybg img{width:100%;height:100%;object-fit:cover;filter:blur(5px);transform:scale(1.04)}
+.storybg::after{content:'';position:absolute;inset:0;background:#2a1013ad}
+.story h1,.story h2,.story .last p{color:var(--ivory)}
+.say{text-shadow:0 1px 12px #2a1013}
+.thread{background:var(--ivory)}
+.shop{background:var(--ivory);color:var(--wine)}.shop:hover{background:#e4dccb}

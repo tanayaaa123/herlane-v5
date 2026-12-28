@@ -1,0 +1,11 @@
+section.cred{height:600svh;padding:0;background:#2a1013;color:#f9f8f2}
+.cred-screen{position:sticky;top:var(--head);height:calc(100svh - var(--head));display:grid;place-items:center;overflow:hidden;background:radial-gradient(120% 90% at 50% 20%,#5a1f24,#2a1013 70%)}
+.cred-lines{display:grid;width:min(1000px,100%);padding:0 24px}
+.cred-line{grid-area:1/1;align-self:center}
+.cred .cred-line h1,.cred .cred-line p{font:500 clamp(2.2rem,min(6.4vw,10svh),5.2rem)/1.14 'Cormorant Garamond',serif;margin:0;text-wrap:balance}
+.cred-line a{display:inline-block;margin-top:32px;padding:11px 28px;border:1px solid #f9f8f2;border-radius:40px;font-size:15px}
+.cred-bar{position:absolute;left:0;bottom:0;width:100%;height:3px;background:#f9f8f2;transform-origin:left;transform:scaleX(0)}
+@media(prefers-reduced-motion:reduce){
+  section.cred{height:auto}.cred-screen{position:static;height:auto;padding:72px 0}
+  .cred-lines{display:block;text-align:center}.cred-line{margin-bottom:48px}.cred-bar{display:none}
+}

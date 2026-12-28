@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+server/orders.json
+.vercel/
+*.log
+.DS_Store
+Thumbs.db

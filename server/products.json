@@ -1,0 +1,6 @@
+[{"id":"cap","name":"Bucket hat","category":"Headwear","price":4500,"sizes":[]},
+{"id":"tote","name":"Structured tote","category":"Carry","price":34900,"sizes":[]},
+{"id":"shirt","name":"Overshirt","category":"Layering","price":19900,"sizes":["XS","S","M","L","XL"]},
+{"id":"scarf","name":"Monogram scarf","category":"Accessories","price":10900,"sizes":[]},
+{"id":"passport","name":"Passport holder","category":"Carry","price":8900,"sizes":[]},
+{"id":"set","name":"Tote, scarf and passport set","category":"Sets","price":54700,"sizes":[]}]
